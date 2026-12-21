@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">PesaTrack</string>
+    <string name="app_tagline">Kenya Business Money Tracker</string>
+    <string name="action_download_report">Download Report</string>
+    <string name="action_add_income">Add Income</string>
+    <string name="action_add_expense">Add Expense</string>
+    <string name="action_add_mpesa_sms">Add M-Pesa SMS</string>
+    <string name="action_paste_sms">Paste</string>
+    <string name="action_save_transaction">Save Transaction</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_delete_cd">Delete transaction</string>
+    <string name="action_change_date">Pick Date</string>
+
+    <string name="dashboard_total_balance">Total Balance</string>
+    <string name="dashboard_income_today">Income Today</string>
+    <string name="dashboard_expense_today">Expense Today</string>
+    <string name="dashboard_balance_month">Balance This Month</string>
+    <string name="dashboard_in_label">In</string>
+    <string name="dashboard_out_label">Out</string>
+
+    <string name="chart_title">Last 7 Days</string>
+    <string name="chart_subtitle">Daily income vs expense</string>
+    <string name="chart_income_label">Income</string>
+    <string name="chart_expense_label">Expense</string>
+    <string name="chart_empty_hint">Add income or expenses to see your 7-day trend</string>
+
+    <string name="transactions_title">Transactions</string>
+    <string name="filter_all">All</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_week">This Week</string>
+    <string name="filter_month">This Month</string>
+    <string name="empty_transactions_title">No transactions yet</string>
+    <string name="empty_transactions_subtitle">Record a sale, log an expense, or paste an M-Pesa SMS to start tracking your business cashflow.</string>
+    <string name="empty_filtered_title">No transactions in this period</string>
+    <string name="empty_filtered_subtitle">Try switching filters or add a new entry above.</string>
+
+    <string name="type_income">Income</string>
+    <string name="type_expense">Expense</string>
+    <string name="category_food">Food</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_wifi">WiFi</string>
+    <string name="category_business">Business</string>
+    <string name="category_airtime">Airtime</string>
+    <string name="badge_mpesa">M-Pesa</string>
+
+    <string name="field_amount_label">Amount (KSh)</string>
+    <string name="field_amount_placeholder">0.00</string>
+    <string name="field_category_label">Category</string>
+    <string name="field_note_label">Note (optional)</string>
+    <string name="field_note_placeholder">e.g. Stock delivery, lunch, customer order</string>
+    <string name="field_date_label">Date</string>
+    <string name="error_invalid_amount">Enter a valid amount greater than 0</string>
+
+    <string name="mpesa_sheet_title">Add M-Pesa SMS</string>
+    <string name="mpesa_sheet_subtitle">Paste an M-Pesa confirmation message to auto-extract the amount, type, and reference.</string>
+    <string name="mpesa_input_label">M-Pesa SMS message</string>
+    <string name="mpesa_input_placeholder">Paste message e.g. TKL4X82P1Q Confirmed. You have received Ksh2,500.00 from...</string>
+    <string name="mpesa_parse_error">Could not find a KSh amount in this message. Paste a full M-Pesa confirmation SMS.</string>
+    <string name="mpesa_detected_badge">Detected</string>
+    <string name="mpesa_clipboard_empty">Clipboard is empty</string>
+    <string name="mpesa_try_hint">Tip: Works with Received, Sent, Paybill, Till, Withdraw, and Airtime SMS messages.</string>
+
+    <string name="snackbar_saved">Transaction saved</string>
+    <string name="snackbar_mpesa_saved">M-Pesa transaction added</string>
+    <string name="snackbar_deleted">Transaction deleted</string>
+    <string name="snackbar_report_saved">Report downloaded successfully</string>
+    <string name="snackbar_report_failed">Could not save report file</string>
+    <string name="snackbar_no_data_export">Add at least one transaction before exporting</string>
+</resources>

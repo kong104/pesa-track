@@ -1,0 +1,6 @@
+{
+  "name": "PesaTrack",
+  "description": "Clean mobile money tracker for small businesses in Kenya with KSh tracking, 7-day cashflow chart, M-Pesa SMS auto-parser, and TXT report export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
